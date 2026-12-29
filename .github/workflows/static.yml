@@ -1,0 +1,34 @@
+name: Publish OneLLM Lab
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.release.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify and unpack the static site
+        run: |
+          sha256sum --check --strict site.sha256
+          unzip -q site.zip -d _site
+          test -s _site/index.html
+          test -s _site/en/index.html
+          test -s _site/benchmarks/index.html
+          test -s _site/sitemap.xml
+          test -z "$(find _site -type l -print -quit)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: release
+        uses: actions/deploy-pages@v4
