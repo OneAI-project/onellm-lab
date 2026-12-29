@@ -1,19 +1,28 @@
 # OneLLM Lab
 
-[中文首页](https://oneai-project.github.io/onellm-lab/) · [English](https://oneai-project.github.io/onellm-lab/en/)
+[简体中文](https://oneai-project.github.io/onellm-lab/) · [繁體中文](https://oneai-project.github.io/onellm-lab/zh-hant/) · [English](https://oneai-project.github.io/onellm-lab/en/) · [日本語](https://oneai-project.github.io/onellm-lab/ja/) · [Español](https://oneai-project.github.io/onellm-lab/es/) · [한국어](https://oneai-project.github.io/onellm-lab/ko/)
 
-查本地 AI 模型的实际下载量，核对不同设备的测试条件，用样例文件试做 OneLLM Office 的常见任务。
+[实用指南](https://oneai-project.github.io/onellm-lab/guides/)围绕手机离线使用、本地模型下载、设备实测、Ollama 和日常办公展开。页面可直接阅读。文件检查、清单比对和练习在浏览器中运行。
 
-- [模型库](https://oneai-project.github.io/onellm-lab/models/) 支持按平台和任务筛选，最多同时对照三款模型。
-- [开源测速](https://oneai-project.github.io/onellm-lab/benchmarks/) 收录 1,373 条设备记录及原始日志链接。可按设备、引擎、任务、冷启动状态和模型筛选、导出。
-- [MiniCPM-V 4.7](https://oneai-project.github.io/onellm-lab/benchmarks/minicpm-v-4-7/) 比较 1B 和 35B-A3B 在两档视觉压缩下的 18 项公开成绩。
-- [Qwen3.5](https://oneai-project.github.io/onellm-lab/benchmarks/qwen3-5/) 对照思考与直答分数，查看 LiteRT-LM 手机记录和测试条件。
-- [OneLLM Office](https://oneai-project.github.io/onellm-lab/office/) 提供 PDF 表格提取、Excel 对账、周报与演示稿等十个文件练习。
+## 先看三个问题
+
+- **两个 35B 有什么区别？** 对照 [OneLLM 的 MiniCPM-V 4.7 安卓包](https://oneai-project.github.io/onellm-lab/models/minicpm-v-4-7-35b-a3b/)和 [Qwen4 的 GGUF 主分片](https://oneai-project.github.io/onellm-lab/guides/qwen4-35b-a3b-gguf/)，核对总下载量、可选组件和适用的运行环境。
+- **为什么几乎相同的生成速度，第一句话却要多等一秒？** 从 [42 条 iPhone 17 Pro 日志](https://oneai-project.github.io/onellm-lab/guides/gemma-4-iphone-benchmark/)检查冷启动、任务长度与首个 token。也可以到[实测数据](https://oneai-project.github.io/onellm-lab/benchmarks/)自行筛选和导出。
+- **怎么判断 Office 给的表格能不能交付？** 下载[送货单](https://oneai-project.github.io/onellm-lab/office/pdf-to-excel/)，核对退货负数与重复编号。再试[同一订单、同一时间的两种状态](https://oneai-project.github.io/onellm-lab/office/remove-duplicates-excel/)或[会议里的更正和提议](https://oneai-project.github.io/onellm-lab/office/meeting-notes-to-action-items/)。
+
+## Explore the site
+
+The [model catalog](https://oneai-project.github.io/onellm-lab/en/models/) separates phone downloads, Office builds, upstream GGUF files and experimental configurations. Compare up to three entries or [check local Ollama tags](https://oneai-project.github.io/onellm-lab/en/ollama/#installed). The [Office exercises](https://oneai-project.github.io/onellm-lab/en/office/) include editable materials, practice prompts and review steps.
+
+- [iPhone のオフライン動作を確かめる](https://oneai-project.github.io/onellm-lab/ja/guides/how-to-run-local-llm-on-iphone/) · [2027年カレンダー](https://oneai-project.github.io/onellm-lab/ja/office/2027-calendar/)
+- [Modelos para Android según la memoria disponible](https://oneai-project.github.io/onellm-lab/es/guides/local-llm-android/) · [Convertir PDF a Excel](https://oneai-project.github.io/onellm-lab/es/office/pdf-to-excel/)
+- [Gemma 4 E2B와 E4B 비교](https://oneai-project.github.io/onellm-lab/ko/guides/gemma-4-e2b-vs-e4b/) · [회의록에서 할 일 추출](https://oneai-project.github.io/onellm-lab/ko/office/meeting-notes-to-action-items/)
+- [比較兩份 Excel](https://oneai-project.github.io/onellm-lab/zh-hant/office/compare-excel-files/) · [檢查裝置容量](https://oneai-project.github.io/onellm-lab/zh-hant/tools/model-fit/)
 
 ## Data and attribution
 
-Device runs are from [john-rocky/apple-silicon-llm-bench](https://github.com/john-rocky/apple-silicon-llm-bench/tree/74e9830d6b19b4fd75a964d1b671c6f25b452624) under the [MIT license](https://oneai-project.github.io/onellm-lab/assets/vendor/apple-bench-LICENSE.txt). These independent tests and vendor-reported scores have their own hardware and build conditions. They do not establish in-app speed or compatibility. See [sources and licenses](https://oneai-project.github.io/onellm-lab/en/about/) and [OneLLM](https://www.1stdo.com/).
+The [independent device data](https://github.com/john-rocky/apple-silicon-llm-bench/tree/74e9830d6b19b4fd75a964d1b671c6f25b452624) include 1,373 records and 1,279 distinct input log paths. The [MIT license](https://oneai-project.github.io/onellm-lab/assets/vendor/apple-bench-LICENSE.txt) is included. Results depend on the device, file, task and runtime. They do not establish OneLLM in-app speed or compatibility. Read the [methodology and sources](https://oneai-project.github.io/onellm-lab/en/about/) or visit [OneLLM](https://www.1stdo.com/).
 
 ## Static release
 
-[site.zip](site.zip) contains the HTML, CSS, JavaScript, sample files and local assets for GitHub Pages. Verify the archive with `shasum -a 256 -c site.sha256`, then unzip it and serve the extracted directory with a static HTTP server. Only site files are published. Deployment is manual.
+[site.zip](site.zip) contains the complete static site for GitHub Pages, including HTML, JavaScript, CSS, local assets, data and example files. Verify with `shasum -a 256 -c site.sha256`, extract the archive and serve it over HTTP. The Pages workflow is run manually.
