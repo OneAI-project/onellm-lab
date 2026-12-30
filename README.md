@@ -4,6 +4,27 @@
 
 [实用指南](https://oneai-project.github.io/onellm-lab/guides/)围绕手机离线使用、本地模型下载、设备实测、Ollama 和日常办公展开。页面可直接阅读。文件检查、清单比对和练习在浏览器中运行。
 
+## 20 篇新实操
+
+[按任务选一篇](https://oneai-project.github.io/onellm-lab/#new)。有 Excel、Word 和 PPTX 练习文件，也有逐条可查的测试记录。办公题使用模拟业务数据，正文标明官网演示和读者练习各自做了什么。
+
+**Office 与项目**　[把四页调研报告交付到 Excel](https://oneai-project.github.io/onellm-lab/office/ai-agent-web-research-to-excel/) · [Excel 转 PPT，解释五个百分点](https://oneai-project.github.io/onellm-lab/office/excel-to-powerpoint/) · [可编辑的 Word 会议纪要](https://oneai-project.github.io/onellm-lab/office/meeting-minutes-template/) · [项目周报与延期](https://oneai-project.github.io/onellm-lab/office/project-status-report-template/) · [下拉菜单和逾期天数](https://oneai-project.github.io/onellm-lab/office/excel-project-tracker-drop-down-list/)
+
+**Excel 公式与对账**　[XLOOKUP 找生效价](https://oneai-project.github.io/onellm-lab/office/excel-xlookup-latest-price/) · [费用报销与预付款](https://oneai-project.github.io/onellm-lab/office/excel-expense-report-template/) · [含退货的透视表](https://oneai-project.github.io/onellm-lab/office/excel-pivot-table-example/) · [按件对账](https://oneai-project.github.io/onellm-lab/office/compare-two-columns-excel/) · [多条件库存查找](https://oneai-project.github.io/onellm-lab/office/index-match-multiple-criteria/) · [从 iPhone 日志算标准差](https://oneai-project.github.io/onellm-lab/office/standard-deviation-excel/)
+
+**模型与设备**　[Mac 选型](https://oneai-project.github.io/onellm-lab/guides/best-local-llm-for-mac/) · [手机小模型逐题对照](https://oneai-project.github.io/onellm-lab/guides/small-language-models/) · [读 GGUF 文件头](https://oneai-project.github.io/onellm-lab/guides/what-is-gguf/) · [导入 GGUF 到 Ollama](https://oneai-project.github.io/onellm-lab/guides/ollama-import-gguf/) · [Ollama 和 LM Studio](https://oneai-project.github.io/onellm-lab/guides/ollama-vs-lm-studio/)
+
+**手机和隐私**　[扫描小票找回负号](https://oneai-project.github.io/onellm-lab/guides/ocr-image-to-text-android/) · [离线翻译和双语卡](https://oneai-project.github.io/onellm-lab/guides/google-translate-offline/) · [iPhone 语音备忘录转文字](https://oneai-project.github.io/onellm-lab/guides/transcribe-voice-memos-iphone/) · [切换模型时的消息范围](https://oneai-project.github.io/onellm-lab/guides/private-ai-local-vs-cloud/)
+
+## Try a worked example
+
+- [Check a purchase order against six quotes](https://oneai-project.github.io/onellm-lab/en/office/excel-xlookup-latest-price/) and move the order date to see the total change.
+- [Audit four reports in Excel](https://oneai-project.github.io/onellm-lab/en/office/ai-agent-web-research-to-excel/) and find the correction that changes the total to 1,203.
+- [Inspect five GGUF import attempts](https://oneai-project.github.io/onellm-lab/en/guides/ollama-import-gguf/) on Ollama 0.5.7. One name appeared in the list even though the next step failed.
+- [Compare two 6/12 results](https://oneai-project.github.io/onellm-lab/en/guides/small-language-models/) and pick the questions that matter on a phone.
+
+[Word 會議紀錄範本](https://oneai-project.github.io/onellm-lab/zh-hant/office/meeting-minutes-template/) · [オフライン翻訳を試す](https://oneai-project.github.io/onellm-lab/ja/guides/google-translate-offline/) · [De Excel a PowerPoint](https://oneai-project.github.io/onellm-lab/es/office/excel-to-powerpoint/) · [영수증 인식 결과 확인](https://oneai-project.github.io/onellm-lab/ko/guides/ocr-image-to-text-android/)
+
 ## 先看三个问题
 
 - **两个 35B 有什么区别？** 对照 [OneLLM 的 MiniCPM-V 4.7 安卓包](https://oneai-project.github.io/onellm-lab/models/minicpm-v-4-7-35b-a3b/)和 [Qwen4 的 GGUF 主分片](https://oneai-project.github.io/onellm-lab/guides/qwen4-35b-a3b-gguf/)，核对总下载量、可选组件和适用的运行环境。
@@ -20,6 +41,9 @@ The [model catalog](https://oneai-project.github.io/onellm-lab/en/models/) separ
 - [比較兩份 Excel](https://oneai-project.github.io/onellm-lab/zh-hant/office/compare-excel-files/) · [檢查裝置容量](https://oneai-project.github.io/onellm-lab/zh-hant/tools/model-fit/)
 
 ## Data and attribution
+
+The [phone comparison](https://oneai-project.github.io/onellm-lab/en/guides/small-language-models/) separates 12 scored prompts and three speed runs per file. The [Ollama records](https://oneai-project.github.io/onellm-lab/assets/files/ollama-import.json) cover one small test model and two isolated local sessions. The archive contains the observations and file identifiers. No model weights or application installers are included.
+
 
 The [independent device data](https://github.com/john-rocky/apple-silicon-llm-bench/tree/74e9830d6b19b4fd75a964d1b671c6f25b452624) include 1,373 records and 1,279 distinct input log paths. The [MIT license](https://oneai-project.github.io/onellm-lab/assets/vendor/apple-bench-LICENSE.txt) is included. Results depend on the device, file, task and runtime. They do not establish OneLLM in-app speed or compatibility. Read the [methodology and sources](https://oneai-project.github.io/onellm-lab/en/about/) or visit [OneLLM](https://www.1stdo.com/).
 
