@@ -4,7 +4,22 @@
 
 [实用指南](https://oneai-project.github.io/onellm-lab/guides/)围绕手机离线使用、本地模型下载、设备实测、Ollama 和日常办公展开。页面可直接阅读。文件检查、清单比对和练习在浏览器中运行。
 
-## 20 篇新实操
+## 先用自己的问题试一次
+
+| 想完成的事 | 可以当场检查什么 |
+| --- | --- |
+| [Excel 合并两列](https://oneai-project.github.io/onellm-lab/office/combine-two-columns-excel/#practice) | 把分隔符改成空，观察 1 和 23、12 和 3 为什么得到相同的编号。 |
+| [拆分单元格与姓名](https://oneai-project.github.io/onellm-lab/office/split-cells-excel/#preview) | 换用最后一个逗号，看看 Jr. 跑到了哪一列。 |
+| [寻找和清除重复项](https://oneai-project.github.io/onellm-lab/office/remove-duplicates-excel/#find) | 同一编号的记录时间相同、状态相反，单独导出待复核行。 |
+| [PDF 转 Excel](https://oneai-project.github.io/onellm-lab/office/pdf-to-excel/#pdf-lab) | 对照原图核算退货。文本 PDF 可在本地提取，纯扫描件需要先做 OCR。 |
+| [文字转可编辑 PPT](https://oneai-project.github.io/onellm-lab/office/text-to-powerpoint/#ppt) | 试改提纲和备注，下载 PPTX。网页负责排版，需要分析源文件时再用桌面应用。 |
+| [Excel 甘特图](https://oneai-project.github.io/onellm-lab/office/excel-gantt-chart/#gantt) | 把初稿推迟三天，检查交付是否超过十天，再下载新排期。 |
+| [旅行翻译应用怎么选](https://oneai-project.github.io/onellm-lab/guides/best-translation-app/#airplane) | 下载双语测试卡，断网测试时间、地点和否定句。 |
+| [图片转文字](https://oneai-project.github.io/onellm-lab/guides/ocr-image-to-text-android/#receipt) | 检查收据识别时漏掉的负号，比较重算结果。 |
+
+The [Excel join tool](https://oneai-project.github.io/onellm-lab/en/office/combine-two-columns-excel/), [name splitter](https://oneai-project.github.io/onellm-lab/en/office/split-cells-excel/), [PPTX builder](https://oneai-project.github.io/onellm-lab/en/office/text-to-powerpoint/) and [translation checklist](https://oneai-project.github.io/onellm-lab/en/guides/best-translation-app/) run locally in the browser. Each guide shows when a separate app would help and how to check its output.
+
+## 20 篇专题实操
 
 [按任务选一篇](https://oneai-project.github.io/onellm-lab/#new)。有 Excel、Word 和 PPTX 练习文件，也有逐条可查的测试记录。办公题使用模拟业务数据，正文标明官网演示和读者练习各自做了什么。
 
